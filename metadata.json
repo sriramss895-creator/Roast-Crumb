@@ -1,0 +1,6 @@
+{
+  "name": "Roast & Crumb",
+  "description": "Feature-rich mobile food ordering application with state time-travel, device hardware APIs, notifications, performance profiling, error boundaries, and build configuration tools.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
